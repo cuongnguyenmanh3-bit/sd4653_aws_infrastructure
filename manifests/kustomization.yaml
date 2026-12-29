@@ -1,0 +1,13 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+namespace: msa
+resources:
+  - namespace.yaml
+  - mongo.yaml
+  - backend.yaml
+  - frontend.yaml
+images:
+  - name: 302906904224.dkr.ecr.ap-south-1.amazonaws.com/sd4653/backend
+    newTag: "2"
+  - name: 302906904224.dkr.ecr.ap-south-1.amazonaws.com/sd4653/frontend
+    newTag: "1"
