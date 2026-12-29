@@ -10,7 +10,7 @@ kubeProxy:
   enabled: false
 
 grafana:
-  adminPassword: "Nashtech@123456"   # change this to your own password
+  adminPassword: ""   # change this to your own password
   defaultDashboardsTimezone: Asia/Ho_Chi_Minh
 
 prometheus:
