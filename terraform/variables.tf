@@ -10,7 +10,7 @@ variable "staff_code" {
 
 variable "services" {
   type    = list(string)
-  default = ["web"]
+  default = ["frontend", "backend"]
 }
 
 variable "jenkins_instance_type" {
