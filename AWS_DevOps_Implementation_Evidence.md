@@ -15,15 +15,15 @@ Provision the AWS infrastructure required to run the CI/CD pipeline and Kubernet
 
 **Evidence:** AWS resource configuration and provisioning screenshots.
 
-![AWS provisioning evidence 1](image-1.png)
+<img width="1593" height="634" alt="image" src="https://github.com/user-attachments/assets/940256e4-14e4-42bf-bb6a-e6a760cf6715" />
 
-![AWS provisioning evidence 2](image.png)
+<img width="1908" height="992" alt="image" src="https://github.com/user-attachments/assets/a8c86878-f092-4afe-87a3-dcf762419f7f" />
 
-![AWS provisioning evidence 3](image-28.png)
+<img width="1901" height="554" alt="image" src="https://github.com/user-attachments/assets/ad08aa84-418b-40c8-ba4b-5cac33ea6273" />
 
-![AWS provisioning evidence 4](image-29.png)
+<img width="1912" height="498" alt="image" src="https://github.com/user-attachments/assets/c9ed2be8-e373-4b53-956a-337b70b5304a" />
 
-![AWS provisioning evidence 5](image-30.png)
+<img width="1916" height="449" alt="image" src="https://github.com/user-attachments/assets/cac0dbc7-db42-4f88-aac2-d88157036949" />
 
 ## 3. Install Docker and Jenkins
 
@@ -31,7 +31,8 @@ Install Docker to support container image builds and Jenkins to automate the bui
 
 **Evidence:** Docker and Jenkins installation screenshot.
 
-![Docker and Jenkins installation](image-2.png)
+<img width="1286" height="437" alt="image" src="https://github.com/user-attachments/assets/079d0268-c818-41ee-b359-7520ef3cfa2d" />
+
 
 ## 4. Set Up the Jenkins CI/CD Pipeline
 
@@ -39,19 +40,19 @@ Configure a Jenkins pipeline connected to the application repository. The pipeli
 
 Review the Jenkins console output and stage results to confirm that each configured stage completes successfully. The screenshots below document the pipeline configuration and execution.
 
-![Jenkins pipeline evidence 1](image-3.png)
+<img width="1286" height="437" alt="image" src="https://github.com/user-attachments/assets/0df72782-9e07-4270-b035-7aa51e12babb" />
 
-![Jenkins pipeline evidence 2](image-4.png)
+<img width="1903" height="912" alt="image" src="https://github.com/user-attachments/assets/01b4db18-8499-427c-b2b6-afc46542c53f" />
 
-![Jenkins pipeline evidence 3](image-5.png)
+<img width="1894" height="924" alt="image" src="https://github.com/user-attachments/assets/bb33226e-0de5-4f07-a4b5-8691d89b05f6" />
 
-![Jenkins pipeline evidence 4](image-8.png)
+<img width="1775" height="888" alt="image" src="https://github.com/user-attachments/assets/cc263294-3329-4e8e-9918-73d925667746" />
 
-![Jenkins pipeline evidence 5](image-9.png)
+<img width="1775" height="888" alt="image" src="https://github.com/user-attachments/assets/20fc32a5-ca05-4e5f-8920-89435c78c48b" />
 
-![Jenkins pipeline evidence 6](image-6.png)
+<img width="1905" height="541" alt="image" src="https://github.com/user-attachments/assets/da036c79-c203-4b7a-bf20-c567913c618e" />
 
-![Jenkins pipeline evidence 7](image-7.png)
+<img width="1905" height="541" alt="image" src="https://github.com/user-attachments/assets/24081293-f10e-4f02-bd52-9819155091a8" />
 
 ## 5. GitOps Deployment with Argo CD
 
@@ -61,19 +62,19 @@ Configure an Argo CD Application to reference the repository path containing the
 
 **Evidence:** Argo CD installation, application configuration, synchronization, and deployment screenshots.
 
-![Argo CD evidence 1](image-11.png)
+<img width="996" height="244" alt="image" src="https://github.com/user-attachments/assets/ab7595e0-960d-4f55-951f-3777c6965a92" />
 
-![Argo CD evidence 2](image-12.png)
+<img width="996" height="244" alt="image" src="https://github.com/user-attachments/assets/79242d1f-55f5-4ac0-ae9d-0c144ba6b5fa" />
 
-![Argo CD evidence 3](image-18.png)
+<img width="914" height="98" alt="image" src="https://github.com/user-attachments/assets/abd1b1c3-47ab-4ddf-aedf-304215a2074b" />
 
-![Argo CD evidence 4](image-17.png)
+<img width="1509" height="609" alt="image" src="https://github.com/user-attachments/assets/5352640c-30ff-477b-893b-c12fc12bbe0d" />
 
-![Argo CD evidence 5](image-16.png)
+<img width="1509" height="609" alt="image" src="https://github.com/user-attachments/assets/57b98a38-daef-4821-b814-4b66a5fc1083" />
 
-![Argo CD evidence 6](image-20.png)
+<img width="1332" height="180" alt="image" src="https://github.com/user-attachments/assets/4d945548-b2db-493c-a981-4dd89ffc647f" />
 
-![Argo CD evidence 7](image-19.png)
+<img width="1913" height="688" alt="image" src="https://github.com/user-attachments/assets/096e745a-5453-45bb-b4b9-ffddc8d69831" />
 
 ## 6. Set Up Prometheus and Grafana to Monitor EKS Resources
 
@@ -83,14 +84,19 @@ Use the dashboards to inspect relevant metrics such as CPU usage, memory consump
 
 **Evidence:** Monitoring installation, configuration, and dashboard screenshots.
 
-![Monitoring evidence 1](image-25.png)
+<img width="985" height="257" alt="image" src="https://github.com/user-attachments/assets/8594b982-379a-4411-987b-2cda61328b86" />
 
-![Monitoring evidence 2](image-26.png)
+<img width="1275" height="159" alt="image" src="https://github.com/user-attachments/assets/f1a32a34-0aef-40a9-9274-4f5dda78211f" />
 
-![Monitoring evidence 3](image-22.png)
+<img width="1275" height="159" alt="image" src="https://github.com/user-attachments/assets/a24f04c4-57c4-40ab-b707-80ce16495568" />
 
-![Monitoring evidence 4](image-23.png)
+<img width="1902" height="928" alt="image" src="https://github.com/user-attachments/assets/8373f9c1-93e0-4426-96c3-c19fb9b36a58" />
 
-![Monitoring evidence 5](image-27.png)
+<img width="1534" height="164" alt="image" src="https://github.com/user-attachments/assets/6a029d38-a7cd-4f30-8c01-a630c25fd06d" />
 
-![Monitoring evidence 6](image-24.png)
+<img width="1911" height="981" alt="image" src="https://github.com/user-attachments/assets/90b86228-30e9-454c-b22d-63e862e0ae50" />
+
+
+
+
+
