@@ -1,0 +1,22 @@
+# EKS hides these control-plane parts, so Prometheus can't scrape them
+kubeEtcd:
+  enabled: false
+kubeControllerManager:
+  enabled: false
+kubeScheduler:
+  enabled: false
+# kube-proxy metrics are not reachable on EKS by default
+kubeProxy:
+  enabled: false
+
+grafana:
+  adminPassword: "Nashtech@123456"   # change this to your own password
+  defaultDashboardsTimezone: Asia/Ho_Chi_Minh
+
+prometheus:
+  prometheusSpec:
+    retention: 2d
+    resources:
+      requests:
+        cpu: 200m
+        memory: 512Mi
